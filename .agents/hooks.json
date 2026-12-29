@@ -1,0 +1,16 @@
+{
+  "guardrails": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File hooks/guard.ps1 -Tool antigravity",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

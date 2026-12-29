@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Claude Code local files
+.claude/settings.local.json
+CLAUDE.local.md
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.log

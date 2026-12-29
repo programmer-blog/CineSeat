@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      { "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .agents/hooks/guard.ps1 -Tool cursor", "failClosed": true }
+    ],
+    "beforeShellExecution": [
+      { "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .agents/hooks/guard.ps1 -Tool cursor", "failClosed": true }
+    ],
+    "beforeMCPExecution": [
+      { "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .agents/hooks/guard.ps1 -Tool cursor", "failClosed": true }
+    ],
+    "beforeReadFile": [
+      { "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .agents/hooks/guard.ps1 -Tool cursor", "failClosed": true }
+    ]
+  }
+}

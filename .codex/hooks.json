@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .agents/hooks/guard.ps1 -Tool codex",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
