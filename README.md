@@ -58,4 +58,8 @@ pnpm seed
 pnpm dev
 ```
 
+Optional Nginx with Gzip, for local testing: `pnpm nginx:local`, then use http://127.0.0.1:8080. Stop it with `docker compose --profile proxy stop nginx`.
+
+Load test dashboard (needs k6 installed): `pnpm monitoring:local`, then `pnpm load:test --vus 50 --duration 30s`, and open http://127.0.0.1:3001/d/k6-load-test. Stop with `docker compose --profile monitoring stop prometheus grafana`.
+
 API docs: http://127.0.0.1:3000/docs. Tests: `pnpm test` (needs MongoDB running).

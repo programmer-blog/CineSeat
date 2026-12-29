@@ -21,6 +21,9 @@ These work once the code and packages are in place.
 | `pnpm typecheck` | Check types |
 | `pnpm test` | Run tests |
 | `pnpm seed` | Load sample data (ask the owner first) |
+| `pnpm nginx:local` | Start Nginx on port 8080 with Gzip, for local testing |
+| `pnpm monitoring:local` | Start Prometheus (9090) and Grafana (3001) |
+| `pnpm load:test` | Run k6 and send results to Prometheus (needs k6 installed) |
 
 ## Code rules
 

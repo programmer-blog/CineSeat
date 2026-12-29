@@ -3,3 +3,6 @@ name: bookmyshow
 # One compose file per service under docker/. Add a service by adding a line here.
 include:
   - docker/mongodb/compose.yaml
+  - docker/nginx/compose.yaml
+  - docker/prometheus/compose.yaml
+  - docker/grafana/compose.yaml

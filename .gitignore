@@ -16,6 +16,9 @@ coverage/
 # Logs
 logs/
 
+# PM2 runtime data
+.pm2/
+
 # OS and editor
 .DS_Store
 Thumbs.db

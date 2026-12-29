@@ -12,7 +12,10 @@
     "start": "node --env-file-if-exists=.env dist/server.js",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
-    "seed": "tsx --env-file-if-exists=.env src/database/seeds/seed.ts"
+    "seed": "tsx --env-file-if-exists=.env src/database/seeds/seed.ts",
+    "nginx:local": "docker compose --profile proxy up -d nginx",
+    "monitoring:local": "docker compose --profile monitoring up -d prometheus grafana",
+    "load:test": "node scripts/load-test.mjs"
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",
@@ -26,6 +29,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
+    "pm2": "^7.1.4",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"

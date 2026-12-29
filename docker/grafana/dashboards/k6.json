@@ -1,0 +1,54 @@
+{
+  "uid": "k6-load-test",
+  "title": "k6 load test",
+  "schemaVersion": 39,
+  "time": { "from": "now-15m", "to": "now" },
+  "refresh": "5s",
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Requests per second",
+      "gridPos": { "x": 0, "y": 0, "w": 12, "h": 8 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": { "defaults": { "unit": "reqps" }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "sum(rate(k6_http_reqs_total[15s]))", "legendFormat": "requests/s" }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Response time (successful requests)",
+      "gridPos": { "x": 12, "y": 0, "w": 12, "h": 8 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": { "defaults": { "unit": "s" }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "max(k6_http_req_duration_p95{expected_response=\"true\"})", "legendFormat": "p95" },
+        { "refId": "B", "expr": "max(k6_http_req_duration_p99{expected_response=\"true\"})", "legendFormat": "p99" },
+        { "refId": "C", "expr": "avg(k6_http_req_duration_avg{expected_response=\"true\"})", "legendFormat": "average" }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Error rate",
+      "gridPos": { "x": 0, "y": 8, "w": 12, "h": 8 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "fieldConfig": { "defaults": { "unit": "percentunit", "min": 0 }, "overrides": [] },
+      "targets": [
+        { "refId": "A", "expr": "(sum(rate(k6_http_reqs_total{expected_response=\"false\"}[15s])) or vector(0)) / sum(rate(k6_http_reqs_total[15s]))", "legendFormat": "errors" }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Active users (VUs)",
+      "gridPos": { "x": 12, "y": 8, "w": 12, "h": 8 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "refId": "A", "expr": "max(k6_vus)", "legendFormat": "users" }
+      ]
+    }
+  ]
+}

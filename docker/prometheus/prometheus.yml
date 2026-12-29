@@ -1,0 +1,3 @@
+# k6 pushes its metrics, so there is nothing to scrape yet.
+global:
+  scrape_interval: 15s
