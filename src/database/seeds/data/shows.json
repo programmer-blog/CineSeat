@@ -1,0 +1,5 @@
+[
+  { "_id": "show-1", "cinemaId": "cinema-lahore-1", "movieTitle": "Sample Movie One", "daysFromToday": 1, "timeUtc": "13:00", "price": 800 },
+  { "_id": "show-2", "cinemaId": "cinema-lahore-1", "movieTitle": "Sample Movie Two", "daysFromToday": 1, "timeUtc": "16:00", "price": 1000 },
+  { "_id": "show-3", "cinemaId": "cinema-karachi-1", "movieTitle": "Sample Movie One", "daysFromToday": 2, "timeUtc": "14:00", "price": 900 }
+]

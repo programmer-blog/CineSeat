@@ -5,13 +5,34 @@ Shared instructions for every AI coding tool in this repository. This is the sin
 ## Project
 
 - **Name:** bookmyshow
-- **Status:** Initial setup. No application code yet.
-- **Scope:** To be defined.
-- **Tech stack:** To be decided.
+- **Status:** Boilerplate, three read APIs, and seed files are written. Type check and tests pass against local MongoDB.
+- **Scope:** Movie ticket booking backend. First: read APIs for cities, cinemas, and shows. Plan: [docs/plan.md](docs/plan.md).
+- **Tech stack:** Node.js (LTS), Fastify, TypeScript 7, MongoDB, pnpm. Later: Redis, Elasticsearch, Docker, Nginx.
 
 ## Commands
 
-None yet. Add build, run, test, and lint commands once the stack is chosen.
+These work once the code and packages are in place.
+
+| Command | Does |
+|---|---|
+| `pnpm dev` | Run the server with reload |
+| `pnpm build` | Compile to `dist/` |
+| `pnpm start` | Run the compiled server |
+| `pnpm typecheck` | Check types |
+| `pnpm test` | Run tests |
+| `pnpm seed` | Load sample data (ask the owner first) |
+
+## Code rules
+
+- One file, one job. Flow: route, service, repository.
+- Each module has its own `.types.ts`. Types come from the schemas.
+- Everything that runs at startup has its own file in `src/bootstrap/`.
+- Modules never call a third-party provider directly. Use `src/integrations/`, with a fake provider by default.
+- No business logic in `src/shared/utils`.
+- No MongoDB deletes. Mark records as inactive.
+- Redis expiry and delete are allowed for cache and seat hold only.
+- Seeds only insert or update, and never run in production.
+- Telemetry is off by default. Logs go to the console.
 
 ## Communication rules
 

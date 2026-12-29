@@ -8,6 +8,14 @@ secrets/
 .claude/settings.local.json
 CLAUDE.local.md
 
+# Node
+node_modules/
+dist/
+coverage/
+
+# Logs
+logs/
+
 # OS and editor
 .DS_Store
 Thumbs.db

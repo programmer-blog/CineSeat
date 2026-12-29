@@ -1,0 +1,4 @@
+[
+  { "_id": "cinema-lahore-1", "cityId": "city-lahore", "name": "Sample Cinema Gulberg", "address": "Gulberg, Lahore" },
+  { "_id": "cinema-karachi-1", "cityId": "city-karachi", "name": "Sample Cinema Clifton", "address": "Clifton, Karachi" }
+]
