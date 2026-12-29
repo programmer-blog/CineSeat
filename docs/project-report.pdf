@@ -1,0 +1,137 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [6 0 R 8 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2923 >>
+stream
+BT /F2 18 Tf 50 784 Td (CineSeat: project report) Tj ET
+BT /F1 10.5 Tf 50 757 Td () Tj ET
+BT /F1 10.5 Tf 50 741.25 Td (Movie ticket booking backend. Report date: 29 December 2026.) Tj ET
+BT /F1 10.5 Tf 50 725.5 Td () Tj ET
+BT /F2 13 Tf 50 703.75 Td (1. Goal) Tj ET
+BT /F1 10.5 Tf 50 684.25 Td () Tj ET
+BT /F1 10.5 Tf 50 668.5 Td (A clean, production-style backend structure for learning, with a few read APIs, plus safety) Tj ET
+BT /F1 10.5 Tf 50 652.75 Td (  rules for AI coding agents.) Tj ET
+BT /F1 10.5 Tf 50 637 Td () Tj ET
+BT /F2 13 Tf 50 615.25 Td (2. Stack) Tj ET
+BT /F1 10.5 Tf 50 595.75 Td () Tj ET
+BT /F3 8.5 Tf 50 580 Td (| Area       | Tools                      |) Tj ET
+BT /F3 8.5 Tf 50 567.25 Td (| Runtime    | Node.js 24, pnpm           |) Tj ET
+BT /F3 8.5 Tf 50 554.5 Td (| Framework  | Fastify 5, TypeBox         |) Tj ET
+BT /F3 8.5 Tf 50 541.75 Td (| Language   | TypeScript 7               |) Tj ET
+BT /F3 8.5 Tf 50 529 Td (| Database   | MongoDB 8                  |) Tj ET
+BT /F3 8.5 Tf 50 516.25 Td (| Testing    | Vitest, k6                 |) Tj ET
+BT /F3 8.5 Tf 50 503.5 Td (| Infra      | Docker Compose, Nginx, PM2 |) Tj ET
+BT /F3 8.5 Tf 50 490.75 Td (| Monitoring | Prometheus, Grafana        |) Tj ET
+BT /F1 10.5 Tf 50 478 Td () Tj ET
+BT /F2 13 Tf 50 456.25 Td (3. AI guardrails) Tj ET
+BT /F1 10.5 Tf 50 436.75 Td () Tj ET
+BT /F1 10.5 Tf 50 421 Td (- One rules file \(AGENTS.md\) shared by all AI tools.) Tj ET
+BT /F1 10.5 Tf 50 405.25 Td (- A hook script that blocks or asks before risky actions.) Tj ET
+BT /F1 10.5 Tf 50 389.5 Td (- Blocked: deletes, database drops, most git commands, internet access, secrets, files) Tj ET
+BT /F1 10.5 Tf 50 373.75 Td (  outside the project.) Tj ET
+BT /F1 10.5 Tf 50 358 Td (- git status is allowed. Commit and push need permission.) Tj ET
+BT /F1 10.5 Tf 50 342.25 Td (- Tested in Claude Code. Other tools were not tested.) Tj ET
+BT /F1 10.5 Tf 50 326.5 Td () Tj ET
+BT /F2 13 Tf 50 304.75 Td (4. Backend structure) Tj ET
+BT /F1 10.5 Tf 50 285.25 Td () Tj ET
+BT /F1 10.5 Tf 50 269.5 Td (- src/bootstrap: one file per startup concern.) Tj ET
+BT /F1 10.5 Tf 50 253.75 Td (- src/modules: cities, cinemas, shows \(routes, schema, types, service, repository\).) Tj ET
+BT /F1 10.5 Tf 50 238 Td (- src/database: indexes and seed data.) Tj ET
+BT /F1 10.5 Tf 50 222.25 Td (- src/shared: common errors and constants.) Tj ET
+BT /F1 10.5 Tf 50 206.5 Td (- docker: one compose file per service.) Tj ET
+BT /F1 10.5 Tf 50 190.75 Td () Tj ET
+BT /F2 13 Tf 50 169 Td (5. APIs) Tj ET
+BT /F1 10.5 Tf 50 149.5 Td () Tj ET
+BT /F1 10.5 Tf 50 133.75 Td (- GET /health) Tj ET
+BT /F1 10.5 Tf 50 118 Td (- GET /api/v1/cities) Tj ET
+BT /F1 10.5 Tf 50 102.25 Td (- GET /api/v1/cities/{cityId}/cinemas) Tj ET
+BT /F1 10.5 Tf 50 86.5 Td (- GET /api/v1/cinemas/{cinemaId}/shows?date=YYYY-MM-DD) Tj ET
+BT /F1 10.5 Tf 50 70.75 Td (- API docs at /docs) Tj ET
+BT /F1 10.5 Tf 50 55 Td () Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3012 >>
+stream
+BT /F2 13 Tf 50 792 Td (6. Checks) Tj ET
+BT /F1 10.5 Tf 50 772.5 Td () Tj ET
+BT /F1 10.5 Tf 50 756.75 Td (- Type check passes.) Tj ET
+BT /F1 10.5 Tf 50 741 Td (- 6 of 6 API tests pass.) Tj ET
+BT /F1 10.5 Tf 50 725.25 Td () Tj ET
+BT /F2 13 Tf 50 703.5 Td (7. Infrastructure) Tj ET
+BT /F1 10.5 Tf 50 684 Td () Tj ET
+BT /F1 10.5 Tf 50 668.25 Td (- MongoDB in Docker with a named volume.) Tj ET
+BT /F1 10.5 Tf 50 652.5 Td (- Nginx reverse proxy on port 8080 with Gzip settings. The API works through it. Compressed) Tj ET
+BT /F1 10.5 Tf 50 636.75 Td (  headers were not checked.) Tj ET
+BT /F1 10.5 Tf 50 621 Td (- k6 results go to Prometheus and show in Grafana on port 3001. Data reached Prometheus. The) Tj ET
+BT /F1 10.5 Tf 50 605.25 Td (  dashboard graphs were not checked.) Tj ET
+BT /F1 10.5 Tf 50 589.5 Td () Tj ET
+BT /F2 13 Tf 50 567.75 Td (8. Load test results) Tj ET
+BT /F1 10.5 Tf 50 548.25 Td () Tj ET
+BT /F1 10.5 Tf 50 532.5 Td (One process and four processes \(PM2\) on one 4 core laptop, 30 seconds each. The load tool) Tj ET
+BT /F1 10.5 Tf 50 516.75 Td (  and database ran on the same machine.) Tj ET
+BT /F1 10.5 Tf 50 501 Td () Tj ET
+BT /F3 8.5 Tf 50 485.25 Td (| Users | 1 process, req/s | 4 processes, req/s | p95, 1 to 4      |) Tj ET
+BT /F3 8.5 Tf 50 472.5 Td (| 50    | 1052             | 1418               | 152 ms to 89 ms  |) Tj ET
+BT /F3 8.5 Tf 50 459.75 Td (| 200   | 991              | 2256               | 605 ms to 237 ms |) Tj ET
+BT /F1 10.5 Tf 50 447 Td () Tj ET
+BT /F1 10.5 Tf 50 431.25 Td (At 500 and 2000 users many requests could not connect, with one and with four processes. The) Tj ET
+BT /F1 10.5 Tf 50 415.5 Td (  cause is not confirmed.) Tj ET
+BT /F1 10.5 Tf 50 399.75 Td () Tj ET
+BT /F2 13 Tf 50 378 Td (9. Lessons) Tj ET
+BT /F1 10.5 Tf 50 358.5 Td () Tj ET
+BT /F1 10.5 Tf 50 342.75 Td (- One Node process mostly uses one CPU core.) Tj ET
+BT /F1 10.5 Tf 50 327 Td (- Four processes did not give four times the speed.) Tj ET
+BT /F1 10.5 Tf 50 311.25 Td (- Read requests per second together with the error rate.) Tj ET
+BT /F1 10.5 Tf 50 295.5 Td (- Wait for the server to start before testing.) Tj ET
+BT /F1 10.5 Tf 50 279.75 Td (- Users without pauses are far heavier than real users.) Tj ET
+BT /F1 10.5 Tf 50 264 Td (- Plan first and approve each step when working with AI agents.) Tj ET
+BT /F1 10.5 Tf 50 248.25 Td () Tj ET
+BT /F2 13 Tf 50 226.5 Td (10. Next steps) Tj ET
+BT /F1 10.5 Tf 50 207 Td () Tj ET
+BT /F1 10.5 Tf 50 191.25 Td (- Find the cause of connection errors \(larger listen backlog, realistic test with pauses\).) Tj ET
+BT /F1 10.5 Tf 50 175.5 Td (- Booking flow with seat hold \(Redis\) and no double booking.) Tj ET
+BT /F1 10.5 Tf 50 159.75 Td (- Search with Elasticsearch.) Tj ET
+BT /F1 10.5 Tf 50 144 Td (- Login and roles.) Tj ET
+BT /F1 10.5 Tf 50 128.25 Td (- Database password, replica set, CI pipeline.) Tj ET
+BT /F1 10.5 Tf 50 112.5 Td (- Extend the hooks for MongoDB and Docker commands that destroy data.) Tj ET
+BT /F1 10.5 Tf 50 96.75 Td () Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000003455 00000 n 
+0000003601 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6665
+%%EOF
