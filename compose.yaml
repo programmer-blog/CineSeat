@@ -1,4 +1,4 @@
-name: bookmyshow
+name: cineseat
 
 # One compose file per service under docker/. Add a service by adding a line here.
 include:

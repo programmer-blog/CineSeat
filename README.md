@@ -1,4 +1,4 @@
-# bookmyshow
+# CineSeat
 
 ## Status
 
@@ -7,7 +7,7 @@ Backend boilerplate with read APIs for cities, cinemas, and shows. Tests pass ag
 ## Structure
 
 ```
-bookmyshow/
+cineseat-api/
 ├── .agents/
 │   ├── hooks/guard.ps1  # Shared guard hook
 │   └── hooks.json       # Antigravity hooks

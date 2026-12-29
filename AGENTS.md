@@ -4,7 +4,7 @@ Shared instructions for every AI coding tool in this repository. This is the sin
 
 ## Project
 
-- **Name:** bookmyshow
+- **Name:** CineSeat
 - **Status:** Boilerplate, three read APIs, and seed files are written. Type check and tests pass against local MongoDB.
 - **Scope:** Movie ticket booking backend. First: read APIs for cities, cinemas, and shows. Plan: [docs/plan.md](docs/plan.md).
 - **Tech stack:** Node.js (LTS), Fastify, TypeScript 7, MongoDB, pnpm. Later: Redis, Elasticsearch, Docker, Nginx.

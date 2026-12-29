@@ -95,7 +95,7 @@ docker/
 `(later)` means it is added only when needed.
 
 ```text
-bookmyshow/
+cineseat-api/
 ├── src/
 │   ├── server.ts
 │   ├── app.ts

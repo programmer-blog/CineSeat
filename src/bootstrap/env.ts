@@ -19,7 +19,7 @@ export function loadEnv(source: NodeJS.ProcessEnv = process.env): Env {
     port,
     logLevel: source.LOG_LEVEL ?? 'info',
     mongodbUri: source.MONGODB_URI ?? 'mongodb://127.0.0.1:27017',
-    mongodbDb: source.MONGODB_DB ?? 'bookmyshow',
+    mongodbDb: source.MONGODB_DB ?? 'cineseat',
     corsOrigin: source.CORS_ORIGIN ?? 'http://localhost:5173',
     telemetryEnabled: source.TELEMETRY_ENABLED === 'true',
   };

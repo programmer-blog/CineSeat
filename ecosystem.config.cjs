@@ -3,7 +3,7 @@
 module.exports = {
   apps: [
     {
-      name: 'bookmyshow',
+      name: 'cineseat',
       script: 'dist/server.js',
       exec_mode: 'cluster',
       instances: Number(process.env.INSTANCES || 4),
